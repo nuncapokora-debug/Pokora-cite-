@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pokora Nunca</title>
+<meta name="description" content="Pokora Nunca — créateur de contenu. Retrouve-moi sur TikTok, WhatsApp et GitHub.">
+<meta property="og:title" content="Pokora Nunca">
+<meta property="og:description" content="Créateur de contenu. Tous mes liens au même endroit.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230b0c0e'/><text x='50' y='68' font-size='54' font-family='sans-serif' font-weight='bold' fill='%23ffffff' text-anchor='middle'>P</text></svg>">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0b0c0e">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Pokora">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<style>
+  :root {
+    --bg: #0b0c0e;
+    --card: #14161a;
+    --line: #24272e;
+    --ink: #f4f5f7;
+    --muted: #9aa1ad;
+    --accent: #25d366;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px 56px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { width: 100%; max-width: 520px; }
+
+  header { text-align: center; margin-bottom: 34px; }
+  .avatar {
+    width: 92px; height: 92px; border-radius: 50%;
+    margin: 0 auto 18px;
+    background: linear-gradient(145deg, #1d2027, #0f1114);
+    border: 1px solid var(--line);
+    display: grid; place-items: center;
+    font-size: 34px; font-weight: 700; letter-spacing: -1px;
+    color: var(--ink);
+  }
+  h1 { font-size: 30px; font-weight: 700; letter-spacing: -0.8px; }
+  .handle { color: var(--accent); font-size: 15px; margin-top: 4px; }
+  .tagline { color: var(--muted); font-size: 15px; margin-top: 14px; max-width: 40ch; margin-left: auto; margin-right: auto; }
+
+  .links { display: grid; gap: 12px; margin-top: 30px; }
+  a.link {
+    display: flex; align-items: center; gap: 14px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 16px 18px;
+    color: var(--ink);
+    text-decoration: none;
+    transition: border-color .18s ease, transform .18s ease, background .18s ease;
+  }
+  a.link:active { transform: scale(.985); }
+  a.link:hover { border-color: #3a3f49; background: #171a1f; }
+  a.link .ico { width: 22px; height: 22px; flex: 0 0 22px; display: grid; place-items: center; }
+  a.link .ico svg { width: 22px; height: 22px; display: block; }
+  a.link .txt { flex: 1; min-width: 0; }
+  a.link .name { font-size: 15px; font-weight: 600; }
+  a.link .sub { font-size: 12.5px; color: var(--muted); margin-top: 1px; }
+  a.link .arrow { color: var(--muted); font-size: 18px; line-height: 1; }
+
+  .note {
+    margin-top: 34px; padding: 18px;
+    border: 1px solid var(--line); border-radius: 14px;
+    background: rgba(37, 211, 102, .04);
+    font-size: 14px; color: #c8ced8;
+  }
+  .note b { color: var(--ink); }
+
+  .install {
+    display: block; width: 100%; margin-top: 16px;
+    padding: 15px 18px; border: none; border-radius: 14px;
+    background: var(--accent); color: #06110a;
+    font-size: 15.5px; font-weight: 700; font-family: inherit;
+    cursor: pointer; letter-spacing: -0.1pt;
+  }
+  .install:active { transform: scale(.985); }
+  .install[hidden] { display: none; }
+  .hint { margin-top: 10px; font-size: 12.5px; color: var(--muted); text-align: center; }
+  .hint[hidden] { display: none; }
+  footer { margin-top: 34px; text-align: center; color: #6b7280; font-size: 12px; }
+  footer a { color: #6b7280; text-decoration: underline; text-underline-offset: 2px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="avatar">PN</div>
+    <h1>Pokora Nunca</h1>
+    <div class="handle">@pokora.nunca</div>
+    <p class="tagline">Créateur de contenu. Vidéos courtes, direct et coulisses. Tous mes liens sont ici.</p>
+  </header>
+
+  <nav class="links">
+    <a class="link" href="https://www.tiktok.com/@pokora.nunca" target="_blank" rel="noopener">
+      <span class="ico">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 5.82A5.6 5.6 0 0 1 15.2 2h-3.1v13.1a2.7 2.7 0 1 1-2.7-2.7c.3 0 .5 0 .8.1V9.3a5.8 5.8 0 1 0 5 5.75V8.9a8.6 8.6 0 0 0 5 1.6V7.4a5.6 5.6 0 0 1-3.6-1.58z"/></svg>
+      </span>
+      <span class="txt">
+        <span class="name">TikTok</span>
+        <span class="sub">Vidéos et direct</span>
+      </span>
+      <span class="arrow">↗</span>
+    </a>
+
+    <a class="link" href="https://wa.me/34678227828" target="_blank" rel="noopener">
+      <span class="ico">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.98L2 22l5.16-1.5A9.9 9.9 0 1 0 12.04 2zm0 18.1c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.05.9.9-3-.2-.3a8.2 8.2 0 1 1 6.95 3.8zm4.6-6.1c-.25-.13-1.48-.73-1.7-.81-.23-.09-.4-.13-.56.12-.17.25-.65.8-.8.97-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-1.98-1.22 7.4 7.4 0 0 1-1.37-1.7c-.14-.25-.02-.39.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43h-.48c-.16 0-.43.06-.65.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.57.12.16 1.73 2.65 4.2 3.72.58.25 1.04.4 1.4.51.59.19 1.12.16 1.55.1.47-.07 1.48-.6 1.69-1.19.2-.58.2-1.08.14-1.19-.06-.1-.23-.16-.48-.29z"/></svg>
+      </span>
+      <span class="txt">
+        <span class="name">WhatsApp</span>
+        <span class="sub">Me contacter directement</span>
+      </span>
+      <span class="arrow">↗</span>
+    </a>
+
+    <a class="link" href="https://github.com/" target="_blank" rel="noopener">
+      <span class="ico">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.4 9.4 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>
+      </span>
+      <span class="txt">
+        <span class="name">GitHub</span>
+        <span class="sub">Mes projets et mon code</span>
+      </span>
+      <span class="arrow">↗</span>
+    </a>
+
+    <a class="link" href="mailto:nuncapokora@gmail.com">
+      <span class="ico">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+      </span>
+      <span class="txt">
+        <span class="name">Email</span>
+        <span class="sub">Collaborations et partenariats</span>
+      </span>
+      <span class="arrow">↗</span>
+    </a>
+  </nav>
+
+  <div class="note">
+    <b>Une marque, un projet à présenter ?</b> Écris-moi, je réponds sous 24 h. Vidéo courte, placement de produit ou contenu sur mesure.
+  </div>
+
+  <button id="install" class="install" hidden>Installer l'application</button>
+  <p id="hint" class="hint" hidden>Pour l'installer : menu ⋮ de Chrome, puis « Ajouter à l'écran d'accueil ».</p>
+
+  <footer>
+    © 2026 Pokora Nunca · Fait à la main, hébergé sur GitHub Pages
+  </footer>
+
+</div>
+
+<script>
+  // Service worker : nécessaire pour que l'application soit installable
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("sw.js").catch(() => {});
+    });
+  }
+
+  // Bouton d'installation natif (Chrome / Edge sur Android et ordinateur)
+  let deferred = null;
+  const btn = document.getElementById("install");
+  const hint = document.getElementById("hint");
+
+  window.addEventListener("beforeinstallprompt", (e) => {
+    e.preventDefault();
+    deferred = e;
+    btn.hidden = false;
+  });
+
+  btn.addEventListener("click", async () => {
+    if (!deferred) return;
+    deferred.prompt();
+    await deferred.userChoice;
+    deferred = null;
+    btn.hidden = true;
+  });
+
+  window.addEventListener("appinstalled", () => {
+    btn.hidden = true;
+    hint.hidden = true;
+  });
+
+  // Si le navigateur ne propose pas d'installation (iOS, Firefox), on affiche la marche à suivre
+  const isStandalone = window.matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+  window.addEventListener("load", () => {
+    setTimeout(() => {
+      if (!deferred && !isStandalone) hint.hidden = false;
+    }, 1500);
+  });
+</script>
+</body>
+</html>
